@@ -15,7 +15,7 @@ public class Configuration {
   public static final String DEFAULT_PINTEREST_IMAGE_PROXY = "http://opentty.fun/proxy.php?url=";
   public static final int DEFAULT_PINTEREST_PINS_PER_PAGE = 20;
   public static final int PINTEREST_PINS_PER_PAGE_MIN = 1;
-  public static final int PINTEREST_PINS_PER_PAGE_MAX = 25;
+  public static final int PINTEREST_PINS_PER_PAGE_MAX = 50;
 
   /** Where downloaded photos are saved on the memory card. */
   public static final String DEFAULT_PINTEREST_PATH = "file:///SDCard/Pinterest/";

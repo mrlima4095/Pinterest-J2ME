@@ -23,7 +23,7 @@ cd "$SCRIPT_DIR"
 BUILD_DIR="build/standalone"
 COMPILED_DIR="$BUILD_DIR/compiled"
 DIST_DIR="dist"
-VERSION="${VERSION:-1.0.0}"
+VERSION="${VERSION:-1.1.0}"
 
 RUN_JAVA="${RUN_JAVA:-$(command -v java)}"
 PROGUARD_JAR="lib/proguard-ant.jar"
